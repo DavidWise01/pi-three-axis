@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 297
+slug  : pi-three-axis
+seal  : 1c7a7fe8b153fa66c5ac3e7ebc09182a7599d127f873a917ef5581cd1313db45
+prev  : 23a737be3e427a9f98bcd3f8c0262aa0fb4302bd8f1cc6c23ab1c664e423733e
+link  : 75f839089a8bf0110084fddb6aab925c1ba7ab7cbb9d761df8d98a3d799eaebc
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
